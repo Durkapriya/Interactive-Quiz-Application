@@ -1,0 +1,196 @@
+#header{
+    background-color: aqua;
+    font-size: 34px;
+    display: inline-block;
+    width:100%;
+    height: auto;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 20px 10px;
+}
+#st-screen{
+    background-color: white;
+    text-align: center;
+    border-radius: 20px;
+    padding: 90px 45px;
+}
+#st-screen h2{
+    color: black;
+    font-size: 32px;
+    margin-bottom: 15px;
+    margin-top: -20px;
+}
+#para{
+    color: grey;
+    font-style: normal;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+#st-screen ul {
+    text-align: left;
+    display: inline-block;
+    margin: 15px auto;
+    padding-left: 25px;
+    color: black;
+    font-size: 18px;
+    line-height: 2;
+}
+#st-screen li {
+    margin-bottom: 5px;
+}
+#st-screen button{
+    background-color: aqua;
+    padding: 10px 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    cursor: pointer;
+    margin-bottom: -20px;
+}
+#question-text{
+    font-size: 24px;
+}
+#options button {
+    width: 100%;
+    padding: 15px;
+    margin: 8px 0;
+    border: 2px solid #d1d5db;
+    border-radius: 10px;
+    background-color: white;
+    color: #222;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+#options button:hover {
+    background-color: #e0e7ff;
+    border-color: rgb(80, 127, 80);
+}
+#options button.selected {
+    background-color: green;
+    color: white;
+    border-color: darkgreen;
+}
+.progress-container {
+    width: 100%;
+    height: 10px;
+    background-color: #e5e7eb;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+#progress-bar {
+    width: 10%;
+    height: 100%;
+    background-color: black;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+#timer {
+    font-size: 20px;
+    font-weight: bold;
+    color: #16a34a;
+    background-color: #dcfce7;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 15px 0;
+}
+#timer.warning {
+    color: white;
+    background-color: #dc2626;
+}
+#result-screen {
+    text-align: center;
+    font-size: 30px;
+}
+#R-summary {
+    text-align: left;
+    margin-top: 20px;
+    font-size: 18px;
+    white-space: pre-line;
+}
+#R-summary h3 {
+    font-size: 18px;
+    font-weight: bold;
+}
+#R-summary p {
+    padding: 5px;
+    font-size: 18px;
+    margin: 8px 0;
+}
+#result-screen h2 {
+    font-size: 24px;
+}
+#final-score,
+#percentage,
+#pass-fail {
+    font-size: 24px;
+}
+#restart{
+    background-color: aqua;
+    padding: 10px 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+@media screen and (max-width: 768px) {
+    #header {
+        font-size: 28px;
+        padding: 15px 5px;
+    }
+    #st-screen {
+        padding: 50px 20px;
+    }
+    #st-screen h2 {
+        font-size: 28px;
+    }
+    #question-text {
+        font-size: 20px;
+    }
+    #options button {
+        width: 100%;
+        font-size: 15px;
+    }
+    #R-summary {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 480px) {
+    #header {
+        font-size: 22px;
+        padding: 15px 5px;
+    }
+    #st-screen {
+        padding: 35px 15px;
+    }
+    #st-screen h2 {
+        font-size: 24px;
+    }
+    #para {
+        font-size: 15px;
+    }
+    #st-screen button {
+        font-size: 16px;
+    }
+    #question-text {
+        font-size: 18px;
+    }
+    #options button {
+        font-size: 14px;
+        padding: 12px;
+    }
+    #q-screen button,
+    #result-screen button {
+        font-size: 14px;
+        padding: 10px;
+        margin: 4px;
+    }
+    #timer {
+        font-size: 16px;
+    }
+    #R-summary {
+        font-size: 14px;
+    }
+}
+

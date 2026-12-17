@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive Quiz Application</title>
+        <link rel="icon" href="images/quiz.png">
+        <link rel="StyleSheet" href="CSS/style.css">
+    </head>
+    <body>
+        <center>
+            <h1 id="header">Interactive Quiz Application</h1>
+        
+    <section id="st-screen">
+        <h2>Welcome to the Quiz!</h2>
+        <p id="para">Test your Knowledge and check your score</p>
+        <ul>
+            <li>Total Questions 10.</li>
+            <li>Each question has 4 options.</li>
+            <li>Select one answer for each question.</li>
+            <li>You can move using Previous and Next buttons.</li>
+            <li>Your selected answers will be saved.</li>
+            <li>Total quiz time is 10 minutes.</li>
+            <li>Quiz will be submitted automatically when time ends.</li>
+            <li>Click Submit Quiz to finish early.</li>
+        </ul><br/>
+        <button id="startbtn">Start Quiz</button>
+    </section>
+    </center>
+    <section id="q-screen"hidden>
+        <center>
+        <h2 id="questions-no"></h2>
+        <div id="timer">Time: 10:00</div>
+        <h3 id="question-text"></h3>
+        <div id="options"></div>
+        <button id="previous">Previous</button>
+        <button id="next">Next</button>
+        <button id="submit">Submit Quiz</button>
+        </center>
+        <div class="progress-container">
+        <div id="progress-bar"></div>
+        </div>
+    </section>
+    <center>
+    <section id="result-screen" hidden>
+        <h2>Quiz Completed!</h2>
+        <h3 id="final-score"></h3>
+        <h3 id="percentage"></h3>
+        <h3 id="pass-fail"></h3>
+        <div id="R-summary"></div>
+        <button id="restart">Restart Quiz</button>
+    </section>
+    </center>
+
+    
+    <script src="JS/script.js"></script>
+    </body>
+</html>
